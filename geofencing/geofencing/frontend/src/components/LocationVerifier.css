@@ -1,0 +1,162 @@
+/* LocationVerifier CSS */
+
+.location-verifier {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 20px;
+  background: linear-gradient(135deg, rgba(102, 126, 234, 0.1), rgba(118, 75, 162, 0.1));
+  border-radius: 8px;
+  margin: 20px 0;
+}
+
+.location-verifier-card {
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  max-width: 500px;
+  width: 100%;
+  overflow: hidden;
+}
+
+.location-verifier-header {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+.location-verifier-header h3 {
+  margin: 0 0 8px 0;
+  font-size: 1.3em;
+}
+
+.location-verifier-header p {
+  margin: 0;
+  font-size: 0.9em;
+  opacity: 0.9;
+}
+
+.location-verifier-loading {
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.spinner {
+  width: 40px;
+  height: 40px;
+  border: 4px solid #f3f3f3;
+  border-top: 4px solid #667eea;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+  margin: 0 auto 20px;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+.location-verifier-loading p {
+  color: #666;
+  margin: 10px 0;
+  font-weight: 500;
+}
+
+.attempt-count {
+  font-size: 0.85em;
+  color: #999;
+}
+
+.location-verifier-error {
+  padding: 30px 20px;
+  text-align: center;
+}
+
+.error-icon {
+  font-size: 3em;
+  margin-bottom: 15px;
+}
+
+.location-verifier-error h4 {
+  color: #ff6b6b;
+  margin: 15px 0 10px 0;
+  font-size: 1.2em;
+}
+
+.location-verifier-error p {
+  color: #666;
+  margin: 8px 0;
+}
+
+.location-details {
+  background: #f8f8f8;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  padding: 15px;
+  text-align: left;
+  margin: 20px 0;
+  font-size: 0.9em;
+}
+
+.location-details p {
+  margin: 8px 0;
+  color: #555;
+  font-family: monospace;
+}
+
+.location-details strong {
+  color: #333;
+}
+
+.location-verifier-actions {
+  margin-top: 20px;
+}
+
+.btn-retry {
+  background: #667eea;
+  color: white;
+  border: none;
+  padding: 10px 24px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.btn-retry:hover {
+  background: #5568d3;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(102, 126, 234, 0.4);
+}
+
+.location-verifier-success {
+  padding: 30px 20px;
+  text-align: center;
+}
+
+.success-icon {
+  font-size: 3em;
+  margin-bottom: 15px;
+}
+
+.location-verifier-success h4 {
+  color: #28a745;
+  margin: 15px 0 10px 0;
+  font-size: 1.2em;
+}
+
+.location-verifier-success p {
+  color: #666;
+  margin: 8px 0;
+}
+
+.distance-info {
+  background: #e8f5e9;
+  border: 2px solid #4caf50;
+  border-radius: 6px;
+  padding: 10px;
+  color: #1b5e20;
+  font-weight: 500;
+  margin-top: 20px;
+}
